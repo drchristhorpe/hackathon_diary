@@ -112,3 +112,9 @@ the ones most likely to be wrong. Full write-up in `BENCHMARK_CONCLUSIONS.md`.
 `gt_vs_prediction_overlap.csv`, and the cleaning JSONs; the viewer features to the
 `tcr_service` `explore.js` ellipse port; conclusions in `BENCHMARK_CONCLUSIONS.md`.
 — logged by Claude Science.*
+
+---
+
+*Three days, four methods, 755 structures: from raw predictions to a clear verdict
+on where structure prediction can and can't yet be trusted for TCR:pMHC. A pleasure
+to build this together.*
